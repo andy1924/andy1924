@@ -1,8 +1,8 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/sketchbook/header-animated-light.svg"><img src="assets/sketchbook/header-animated-dark.svg" width="100%" alt="Arnav's notebook: Computer Engineering at NMIMS, Mumbai; AI and backend development. An illustrated desk scene with a laptop, dumbbell, badminton racket, drink, and headphones; a small mountain-and-coast study and Formula 1 car, with a notebook side margin and shaded punch holes, faint orange handwritten annotations, and an animated name reveal."></picture>
 
-Hey, I'm **Arnav**. I'm studying Computer Engineering at **NMIMS, Mumbai**. Most of my coding time goes into Python, AI apps, and the APIs behind them.
+Hey, I'm **Arnav**, a Computer Engineering student at **NMIMS, Mumbai**. I mostly work in Python, building AI apps and the backend APIs they run on. I'm especially interested in how AI apps find the right information and how to tell when they get it wrong.
 
-Outside code: gym, badminton, treks, beaches, and F1. Music-wise, a bit of everything.
+Away from the laptop, I like badminton, lifting, treks, and beach days. I follow F1 and listen to a bit of everything.
 
 [Email](mailto:deshpandearnavn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arnav-deshpande-35251b202/)
 
