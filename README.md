@@ -1,93 +1,77 @@
+<h1>
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/cover-light.svg">
-  <img src="assets/editorial/cover-dark.svg" width="100%" alt="Arnav Deshpande — curiosity, put to work. AI systems and thoughtful software, with an illustrated notebook desk. Mumbai, India. Selected work, December 2026.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/masthead-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/masthead-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/masthead-light.svg">
+  <img src="assets/profile/masthead-dark.svg" width="100%" alt="Arnav Deshpande. Computer Engineering at NMIMS, Mumbai. AI, backend engineering, and native apps.">
 </picture>
+</h1>
 
-# Arnav Deshpande
+I'm a Computer Engineering student at NMIMS, Mumbai. My work spans AI backends, retrieval and evaluation, and native apps. Mostly Python; lately macOS, Android TV, and React Native.
 
-**Computer Engineering at NMIMS, Mumbai · AI, backend & product engineering**
-
-I build software around things I'm curious about: how AI finds the right information, how to evaluate its answers, and how a small app can make an everyday interaction feel better. Python is home; recent projects have taken me into native macOS, Android TV, and React Native.
-
-[Selected work](#selected-work) · [Open source](#open-source) · [Research & earlier work](#research--earlier-work) · [Email](mailto:deshpandearnavn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arnav-deshpande-35251b202/)
+**[Email ↗](mailto:deshpandearnavn@gmail.com)** &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/arnav-deshpande-35251b202/) &nbsp; / &nbsp; [Open-source work](#open-source)
 
 ## Selected work
 
-Recent projects, from desktop experiments to applied AI.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile/selected-work-mobile.svg">
+  <img src="assets/profile/selected-work.svg" width="100%" alt="Product previews: Notch Player’s music island and lock-screen record, and CARRICK’s field-report review interface. Both use demo data.">
+</picture>
 
-<h3><a href="https://github.com/andy1924/notch-player">Notch Player ↗</a></h3>
-<p><a href="https://github.com/andy1924/notch-player"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial/notch-light.svg"><img src="assets/editorial/notch-dark.svg" width="100%" alt="Notch Player: an illustrated music island and vinyl record."></picture></a></p>
-<p>Spotify and Apple Music in the MacBook notch. Playback controls, a lock-screen record, desktop players, and a listening-time widget.</p>
-<p><code>macOS</code> <code>Music</code> <code>Desktop</code></p>
-<p><a href="https://github.com/andy1924/notch-player#quick-start">Build & try it</a> · <a href="https://github.com/andy1924/notch-player#compatibility">Compatibility</a></p>
-<h3><a href="https://github.com/andy1924/bravia-tv-launcher">BRAVIA TV Launcher ↗</a></h3>
-<p><a href="https://github.com/andy1924/bravia-tv-launcher"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial/bravia-light.svg"><img src="assets/editorial/bravia-dark.svg" width="100%" alt="BRAVIA TV Launcher: an illustrated scenic clock, five-app dock, and remote."></picture></a></p>
-<p>A quieter home screen for Sony BRAVIA and Google TV: a five-app dock, deliberate focus motion, and a clock screensaver.</p>
-<p><code>Android TV</code> <code>D-pad UI</code></p>
-<p><a href="https://github.com/andy1924/bravia-tv-launcher#build-from-source">Build & preview</a> · <a href="https://github.com/andy1924/bravia-tv-launcher#compatibility">Device checks</a></p>
-<h3><a href="https://github.com/andy1924/khetify">Khetify ↗</a></h3>
-<p><a href="https://github.com/andy1924/khetify"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial/khetify-light.svg"><img src="assets/editorial/khetify-dark.svg" width="100%" alt="Khetify: an illustrated farming app with a satellite field outline."></picture></a></p>
-<p>A farming-app MVP connecting farm planning with dated satellite imagery, NDVI, weather inputs, and AI-assisted plant-photo assessment.</p>
-<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
-<p><a href="https://github.com/andy1924/khetify#run-on-android">Run on Android</a> · <a href="https://github.com/andy1924/khetify#ict-ai-integrations-and-limits">Integrations & limits</a></p>
-<h3><a href="https://github.com/andy1924/CARRICK">CARRICK ↗</a></h3>
-<p><a href="https://github.com/andy1924/CARRICK"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial/carrick-light.svg"><img src="assets/editorial/carrick-dark.svg" width="100%" alt="CARRICK: an illustrated construction crane beside a reviewed project schedule."></picture></a></p>
-<p>Field reports become traceable schedule-update proposals. AI suggests activity matches; planners review dates and changes before XER/CSV export.</p>
-<p><code>Python</code> <code>SQLite</code> <code>RAG</code></p>
-<p><a href="https://github.com/andy1924/CARRICK#run-locally">Run the workspace</a> · <a href="https://github.com/andy1924/CARRICK/blob/main/docs/architecture/ai-rag.md">AI architecture</a></p>
+### [Notch Player ↗](https://github.com/andy1924/notch-player)
+
+Spotify and Apple Music in the MacBook notch, with a lock-screen record, desktop players, and a listening-time widget. **macOS.** [Build & try it](https://github.com/andy1924/notch-player#quick-start).
+
+### [CARRICK ↗](https://github.com/andy1924/CARRICK)
+
+Field reports become traceable schedule-update proposals. AI suggests the activity; a planner reviews the dates and changes before export. **Python · SQLite · RAG.** [Architecture](https://github.com/andy1924/CARRICK/blob/main/docs/architecture/ai-rag.md).
+
+### [BRAVIA TV Launcher ↗](https://github.com/andy1924/bravia-tv-launcher)
+
+A five-app dock, deliberate focus motion, and a clock screensaver for Sony BRAVIA and Google TV. **Android TV.** [Preview & setup](https://github.com/andy1924/bravia-tv-launcher#build-from-source).
+
+### [Khetify ↗](https://github.com/andy1924/khetify)
+
+A farming-app MVP with farm planning, satellite imagery, NDVI, and AI-assisted plant-photo assessment. **React Native · Expo · TypeScript.** [Integrations](https://github.com/andy1924/khetify#ict-ai-integrations-and-limits).
 
 ## Open source
 
-Recently, I've been working on telemetry, structured-output evaluation, and documentation. A few upstream pull requests:
+Recent upstream pull requests:
 
-- **[OpenTelemetry Kotlin](https://github.com/open-telemetry/opentelemetry-kotlin/pulls?q=is%3Apr+author%3Aandy1924)** — [entity merging](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1745), [resettable in-memory exporters](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1724), and [JVM diagnostics](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1660).
-- **[AWS Labs · Stickler](https://github.com/awslabs/stickler)** — [boolean handling in the numeric comparator](https://github.com/awslabs/stickler/pull/534) and [corrected evaluation examples](https://github.com/awslabs/stickler/pull/550).
-- **[KubeArmor](https://github.com/kubearmor/KubeArmor/pull/2986)** — Elasticsearch adapter configuration documentation.
-- **[Sprig](https://github.com/Masterminds/sprig/pull/499)** — clearer Go template date-duration documentation.
-
-## Research & earlier work
-
-**[Graph-RAG](https://github.com/andy1924/Graph-RAG)** · Python, Neo4j, ChromaDB<br>
-Research I co-authored comparing multimodal, graph-based retrieval with a chunk-based baseline. We evaluated answer quality, hallucinations, and response time.
-
-**[UdyogSaarthi](https://github.com/andy1924/UdyogSaarthi)** · FastAPI, PostgreSQL / PostGIS, React, Celery<br>
-A team build helping rural entrepreneurs explore feasibility, finances, compliance, and project reports in multiple languages.
-
-**[AtlasAI](https://github.com/andy1924/AtlasAI)** · LangGraph, retrieval memory, forecasting<br>
-A logistics prototype where I led the AI/ML work. The fleet dashboard uses simulated vessel positions.
-
-**[The First Six Overs](https://github.com/andy1924/The-First-Six-Overs)** · R, Cricsheet, hypothesis testing<br>
-An analysis of ball-by-ball data from 1,227 IPL matches: what the toss, runs, and early wickets tell us.
+- **OpenTelemetry Kotlin** — [entity merging](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1745), [resettable exporters](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1724), and [JVM diagnostics](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1660).
+- **AWS Labs · Stickler** — [numeric-comparator fixes](https://github.com/awslabs/stickler/pull/534) and [evaluation examples](https://github.com/awslabs/stickler/pull/550).
+- **KubeArmor** — [Elasticsearch adapter documentation](https://github.com/kubearmor/KubeArmor/pull/2986). **Sprig** — [date-duration documentation](https://github.com/Masterminds/sprig/pull/499).
 
 <details>
-<summary><strong>Research notes & validation</strong></summary>
+<summary><strong>Research & team projects</strong></summary>
 
-### Graph-RAG benchmark
+### [Graph-RAG](https://github.com/andy1924/Graph-RAG)
 
-| Metric | GraphRAG | Chunk-based baseline |
-| --- | ---: | ---: |
-| Hallucination rate | 0.33% | 2.04% |
-| Mean response time | 6.00 s | 4.02 s |
-| Semantic similarity | 0.5881 | 0.8308 |
+Research I co-authored comparing multimodal, graph-based retrieval with a chunk-based baseline. We measured answer quality, hallucinations, and response time. In the reported benchmark, GraphRAG hallucinated less but took longer and scored lower on semantic similarity. Results depend on the evaluation setup; retrieval F1 definitions differ between the pipelines. [Results & limitations](https://github.com/andy1924/Graph-RAG#current-results-snapshot-repository-json).
 
-In this run, GraphRAG hallucinated less, but took longer and scored lower on semantic similarity. Results depend on the corpus, metric definitions, and evaluation setup. The two pipelines define retrieval F1 differently, so those F1 scores aren't directly comparable.
+### [UdyogSaarthi](https://github.com/andy1924/UdyogSaarthi)
 
-[Results & limitations](https://github.com/andy1924/Graph-RAG#current-results-snapshot-repository-json) · [Benchmark data](https://github.com/andy1924/Graph-RAG/blob/main/results/visual_output/tab1_aggregate_metrics.csv)
+A team build helping rural entrepreneurs explore feasibility, finances, compliance, and multilingual project reports. FastAPI, PostgreSQL / PostGIS, React, and Celery.
 
-### CARRICK export checks
+### [AtlasAI](https://github.com/andy1924/AtlasAI)
 
-Updated XER output passes a parser round trip. Independent import into Oracle P6 remains an external acceptance check. [Export checks & tests](https://github.com/andy1924/CARRICK/tree/main/tests).
+A logistics prototype where I led the AI/ML work: a LangGraph agent, retrieval memory, and carrier forecasting. The fleet dashboard uses simulated vessel positions.
 
-### Recent project maturity
+### [The First Six Overs](https://github.com/andy1924/The-First-Six-Overs)
 
-Notch Player currently builds from source; lock-screen behavior varies by macOS version. BRAVIA's redesigned focus motion still needs TV testing. Khetify is a demo with a mix of live integrations and local fixtures.
+Ball-by-ball analysis of 1,227 IPL matches, looking at the toss, runs, and early wickets. R, Cricsheet, and hypothesis testing.
+
+</details>
+
+<details>
+<summary>Project notes</summary>
+
+Notch Player builds from source; lock-screen behavior varies by macOS version. CARRICK’s XER output passes a parser round trip; an independent Oracle P6 import remains an external acceptance check. BRAVIA’s redesigned focus motion still needs TV testing. Khetify is a demo combining live integrations with local fixtures.
 
 </details>
 
 ---
 
-Away from the keyboard: **badminton, lifting, treks, beach days, F1, and music.**
+Badminton, lifting, F1, music, and getting outdoors when I can.
 
-I'm looking for opportunities in **AI, backend, and full-stack engineering**. Have something worth building? **[Let's talk ↗](mailto:deshpandearnavn@gmail.com)**
-
-<sub>Last refreshed · December 2026</sub>
+**Open to AI, backend, and full-stack opportunities.** [Get in touch ↗](mailto:deshpandearnavn@gmail.com)

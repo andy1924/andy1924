@@ -20,13 +20,18 @@
 !/assets/sketchbook/cricket.png
 !/assets/sketchbook/cricket-light.png
 
-# Editorial profile assets and their reproducible source.
-!/assets/editorial/
-/assets/editorial/*
-!/assets/editorial/*.svg
+# Profile artwork source and design rationale.
 !/scripts/
 /scripts/*
 !/scripts/build_profile.py
 !/docs/
 /docs/*
 !/docs/profile-design.md
+
+# Current profile identity and product previews.
+!/assets/profile/
+/assets/profile/*
+!/assets/profile/masthead-*.svg
+!/assets/profile/selected-work*.svg
+!/assets/profile/notch-preview.png
+!/assets/profile/carrick-preview.png

@@ -1,26 +1,37 @@
 # Profile design
 
-Updated December 1, 2026. The GitHub profile is an editorial notebook: warm paper, forest ink, copper accents, a serif display voice, and restrained technical drawings. Native GitHub text carries the identity, project descriptions, navigation, and calls to action.
+Updated December 1, 2026.
 
-## Research translated into decisions
+## Direction
 
-- [GitHub Primer designer checklist](https://primer.style/accessibility/tools-and-resources/checklists/designer-checklist/): sequential headings, concise sections, descriptive links, text alternatives, and content available outside illustrations. The README uses one H1, H2 sections, H3 project headings, and native text for all essential facts.
-- [Carbon spacing](https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview): repeat a small spacing scale rather than choosing independent offsets. Cover assets share a 32 px inset, repeated rules, aligned category labels, and consistent illustration bounds. GitHub controls the actual README spacing.
-- [Material typography](https://m3.material.io/styles/typography/applying-type): use expressive typography for short display statements and readable body type for descriptions. Georgia is restricted to display/decorative annotations; actual descriptions remain native GitHub text.
-- [WCAG contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum): at least 4.5:1 for ordinary text and 3:1 for large text. Check each theme's primary, secondary, and accent text against the cover backgrounds. Fine grids and separator lines are decorative.
-- [Primer resizing and spacing](https://primer.style/accessibility/design-guidance/text-resize-and-spacing/): preserve readable, resizable text. Artwork is supplemental, not a screenshot of the README. Essential descriptions remain HTML/Markdown rather than embedded into images.
-- [GitHub formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github): use supported Markdown, HTML, and picture elements for light/dark artwork. No custom README CSS or JavaScript.
+A typography-led developer profile. Identity comes first, product evidence second, and contribution history third. The page uses GitHub’s own canvas and native body text; the masthead has no panel, background color, illustration crop, or marketing slogan. A single terracotta punctuation mark provides the accent.
 
-## Artwork
+The desktop masthead is 1200 × 428. A separately composed 640 × 312 masthead keeps the name readable on narrow screens. Both have light and dark variants selected with supported picture media queries. Name, metadata, and discipline labels have fixed alignment and a single sans-serif family.
 
-Run `python3 scripts/build_profile.py` to rebuild the ten self-contained SVG assets in `assets/editorial/`. The generator uses the standard library, and retains the original approved desk artwork from the existing tracked header SVG without altering its raster bytes. New project drawings are editable vectors, conceptual rather than screenshots. No external fonts, analytics, badge services, or runtime image services are required.
+Project previews are actual published product imagery: Notch Player’s public demo image and a locally captured CARRICK product tour. Complete image bounds are preserved with `preserveAspectRatio="xMidYMid meet"`. A desktop spread places them side by side, while a dedicated mobile spread stacks them. Project descriptions, technology, and links remain native text and can be read independently of the imagery.
 
-Color tokens, in generator order: background, primary ink, secondary ink, decorative line, copper accent, illustration wash, illustration panel. Light and dark themes share geometry and content.
+The primary content is short. Four recent projects are followed by recent upstream PRs. Research, team attribution, evaluation caveats, and project maturity notes are accessible in disclosure sections. Kintsugi is excluded.
 
-Projects use a single-column reading order with wide, compact illustration plates. This keeps native project text at full width on phones, avoids layout tables, and preserves the same hierarchy on desktop. All critical text remains visible if artwork is unavailable, and all images have text alternatives. Desktop and narrow mobile previews are checked in both themes.
+## Design references applied
 
-## Content sourcing
+- [GitHub Primer’s designer checklist](https://primer.style/accessibility/tools-and-resources/checklists/designer-checklist/): a sequential heading structure, accessible image alternatives, descriptive links, and concise sections. The masthead is the single H1, named through its image alternative.
+- [Carbon spacing](https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview): a repeated spacing scale and alignment relationships. Product images share a 32 px desktop gutter; GitHub owns native text spacing.
+- [Material typography](https://m3.material.io/styles/typography/applying-type): display and body have distinct roles. The oversized name supplies identity; body copy uses GitHub’s own readable text styles. No decorative phrases compete with project content.
+- [WCAG contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum): masthead primary, secondary, and accent colors are checked against GitHub’s default light and dark canvases. Ordinary text targets at least 4.5:1.
+- [Primer resizing and spacing](https://primer.style/accessibility/design-guidance/text-resize-and-spacing/): essential descriptions remain native, resizable text. The mobile artwork is composed for its actual aspect ratio instead of shrinking the desktop layout.
+- [GitHub formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github): supported headings, pictures, links, and details; no custom README CSS or JavaScript.
 
-Project descriptions were checked against the public default-branch READMEs of Notch Player, BRAVIA TV Launcher, Khetify, CARRICK, and Graph-RAG. Upstream PRs were found using `author:andy1924 -user:andy1924`, sorted by recent updates. Contributions are described as pull requests without assuming merged status. Existing team attribution and research limitations are retained.
+## Assets and provenance
 
-Only the profile README, design notes, artwork generator, and explicitly allowed profile assets are intended for this repository. Local resume files, generated review previews, private data, and other workspace material stay ignored.
+`python3 scripts/build_profile.py` generates four mastheads and two responsive image spreads using only the standard library. Product PNG bytes are embedded unchanged into the SVG composition.
+
+- `assets/profile/notch-preview.png`: copied from [Notch Player’s public social preview](https://github.com/andy1924/notch-player/blob/main/assets/social-preview.png), blob `f4b64123c6689b330b3ad44faf96634a015781de`. Uses demo tracks.
+- `assets/profile/carrick-preview.png`: browser capture of the `.product-window` in the public CARRICK landing page, using synthetic pump-station data. Source blobs: HTML `6e2aea0e750fc4d665540634513fe28ca328e2a2`, CSS `30ed94c2e600c4b0bfc4cfaa1cc74c7193c0af59`, JavaScript `5f24ebbbef46f35596084cfe8d216d99b47297be`. Captured December 1, 2026. No account data, server credentials, or private workspace state is included.
+
+Previous notebook artwork remains in Git history and the original assets. The replaced editorial cover files are removed to avoid maintaining an unused competing design system.
+
+## Verification
+
+Inspect the rendered profile with GitHub’s actual stylesheet in both themes, at desktop, 390 px, and 320 px widths. Check image decoding, selected picture sources, overflow, accessible H1 naming, links, and disclosure content. Generated review screenshots remain local and ignored.
+
+Repository descriptions and upstream PRs retain the verified sources from the preceding content refresh. PRs are presented as pull requests without claims about merged status. New work in this revision changes presentation and copy length rather than adding unverified achievements.
