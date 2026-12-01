@@ -49,9 +49,6 @@ def monogram():
  inner=[(92,130),(136,130),(114,59)]
  dx,dy=85,-74
  s=''
- # A lightweight construction grid stays behind the sculpture.
- for y in (35,95,155,215):s+=path(f'M-70 {y} H350','line',.6)
- for x in (-25,35,95,155,215,275,335):s+=path(f'M{x} -15 V235','line',.6)
  s+='<g class="breathe">'
  s+=f'<g transform="translate({dx} {dy})">'+path(shape,'accent',1,'back','fill-rule="evenodd"')+'</g>'
  for polygon in (outer,inner):
@@ -65,10 +62,19 @@ def monogram():
  s+=path(shape,'face',1,'face','fill-rule="evenodd"')
  s+=path('M82 0 L114 59 M145 0 L114 59','ink',.5,'none','opacity=".18"')
  s+='</g>'
- # A routed signal passes underneath, using the same geometry as project rows.
- s+=path('M255 180 H325 V131','line',1)
- s+=path('M255 180 H325 V131','accent',1.7,extra='class="trace"')
- for x,y in [(255,180),(325,131)]:s+=circle(x,y,3,'accent',1,'accent')
+
+ return s
+
+
+def first_name(baseline,size,spacing):
+ # Match Arial's cap height and baseline. Mirroring puts the extrusion to the
+ # left, so the sculpted A reads directly into the remaining letters.
+ cap_height=size*.7295
+ scale=cap_height/220
+ origin=4+(85+228)*scale
+ top=baseline-cap_height
+ s=f'<g transform="translate({origin:.3f} {top:.3f}) scale({-scale:.6f} {scale:.6f})">{monogram()}</g>'
+ s+=text(origin+size*.025,baseline,'rnav',size,'ink',700,spacing)
  return s
 
 
@@ -125,8 +131,7 @@ for theme,C in THEMES.items():
    w,h=640,410
    s=text(0,20,'COMPUTER ENGINEERING',15,'secondary',500,1)
    s+=text(638,20,'NMIMS / MUMBAI',15,'secondary',500,1,'end')
-   s+=text(0,164,'Arnav',112,'ink',700,-3.4)
-   s+=f'<g transform="translate(451 63) scale(.39)">{monogram()}</g>'
+   s+=first_name(164,112,-3.4)
    s+=text(0,294,f'Deshpande<tspan fill="{C["accent"]}">.</tspan>',112,'ink',700,-3.4)
    s+=path('M0 344 H637','line',1)
    s+=text(0,379,'AI / BACKEND / NATIVE APPS',17,'secondary',500,1)
@@ -135,14 +140,13 @@ for theme,C in THEMES.items():
    w,h=1200,552
    s=text(0,25,'COMPUTER ENGINEERING',18,'secondary',500,1.3)
    s+=text(1196,25,'NMIMS / MUMBAI',18,'secondary',500,1.3,'end')
-   s+=text(0,222,'Arnav',190,'ink',700,-5.5)
-   s+=f'<g transform="translate(855 116) scale(.70)">{monogram()}</g>'
+   s+=first_name(222,190,-5.5)
    s+=text(0,430,f'Deshpande<tspan fill="{C["accent"]}">.</tspan>',190,'ink',700,-5.5)
    s+=path('M0 491 H1196','line',1)
    s+=text(0,529,'AI / BACKEND / NATIVE APPS',21,'secondary',500,1.2)
    s+=text(1196,529,'andy1924',20,'accent',400,0,'end',True)
   suffix='-mobile' if mobile else ''
-  save(f'masthead-{theme}{suffix}.svg',w,h,s,'Arnav Deshpande.','Computer Engineering at NMIMS, Mumbai. AI, backends, and native apps. A layered architectural A accompanies the wordmark.')
+  save(f'masthead-{theme}{suffix}.svg',w,h,s,'Arnav Deshpande.','Computer Engineering at NMIMS, Mumbai. AI, backends, and native apps. The mirrored, animated architectural A forms the first letter of Arnav.')
   # A contact wordmark closes the same visual system as the opening identity.
   w,h=(640,185) if mobile else (1200,220)
   cta=path(f'M0 1 H{w}','line',1)

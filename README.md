@@ -1,9 +1,9 @@
 <h1>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/masthead-light-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/masthead-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/masthead-light.svg">
-  <img src="assets/profile/masthead-dark.svg" width="100%" alt="Arnav Deshpande. Computer Engineering at NMIMS, Mumbai. AI, backend engineering, and native apps.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/masthead-light-mobile.svg?v=inline-a">
+  <source media="(max-width: 600px)" srcset="assets/profile/masthead-dark-mobile.svg?v=inline-a">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/masthead-light.svg?v=inline-a">
+  <img src="assets/profile/masthead-dark.svg?v=inline-a" width="100%" alt="Arnav Deshpande. Computer Engineering at NMIMS, Mumbai. AI, backend engineering, and native apps.">
 </picture>
 </h1>
 

@@ -6,7 +6,7 @@ Updated December 1, 2026.
 
 A typographic engineering portfolio, with an architectural A as its signature. The oversized wordmark is retained, while a layered vector extrusion gives the identity a distinctive physical form. Terracotta is the single accent. Every asset has a transparent canvas so the graphics sit directly on GitHub’s native page rather than inside an unrelated panel.
 
-The monogram is constructed from front and back profiles, connecting faces, and thirty contour planes. It moves vertically by five SVG units over nine seconds. A routed signal travels along its construction line. This is decorative motion: the name and all project information remain continuously visible. Reduced-motion preferences disable every animation.
+The monogram is constructed from front and back profiles, connecting faces, and thirty contour planes. It moves vertically by five SVG units over nine seconds. This is decorative motion: the name and all project information remain continuously visible. Reduced-motion preferences disable every animation.
 
 A linked contact wordmark closes the page using the same type, accent, and fine rule as the header. The native opportunity statement and contact links remain available below it.
 
@@ -14,7 +14,7 @@ Four project rows use the same number, typography, baseline, category, arrow, an
 
 ## Responsive composition
 
-Desktop mastheads use a 1200 × 552 viewBox; mobile mastheads are separately composed at 640 × 410. The 3D mark is smaller on mobile, with clear space around the name. Project rows have separate desktop and mobile compositions: mobile puts the number, title, and category across the available width and omits the desktop schematic to preserve legibility.
+Desktop mastheads use a 1200 × 552 viewBox; mobile mastheads are separately composed at 640 × 410. The animated A is the actual first letter of Arnav, scaled to the surrounding type’s cap height and aligned to its baseline. It is mirrored horizontally so the extrusion extends left, away from the remaining letters. The separate corner monogram is removed. The letter receives the same integration on mobile. Project rows have separate desktop and mobile compositions: mobile puts the number, title, and category across the available width and omits the desktop schematic to preserve legibility.
 
 The README uses one H1 and four linked H3 project headings. Image alternatives provide their accessible names. Descriptions, technology emphasis, repository links, research attribution, project notes, and contribution history remain native HTML/Markdown. All four project images link directly to their repositories.
 
