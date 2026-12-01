@@ -1,9 +1,7 @@
-"""Build the profile's SVG mastheads and responsive product-image spread.
+"""Build the profile's four theme-aware desktop and mobile SVG mastheads.
 
-Standard-library only. Product PNGs are embedded unchanged; viewBoxes and
-`meet` preserve the complete images. No screenshot region is cropped.
+Standard-library only; each masthead uses a transparent canvas.
 """
-from base64 import b64encode
 from html import escape
 from pathlib import Path
 
@@ -57,26 +55,4 @@ for theme, c in THEMES.items():
              'Computer Engineering at NMIMS, Mumbai. AI, backend engineering, and native apps.')
 
 
-images = {name: b64encode((OUT / f'{name}-preview.png').read_bytes()).decode()
-          for name in ('notch', 'carrick')}
-for mobile in (False, True):
-    # Complete product previews, with equal visual weight. No invented mock UI.
-    if mobile:
-        w, h = 640, 680
-        positions = [(0, 0, 640, 320), (0, 360, 640, 314)]
-    else:
-        w, h = 1200, 294
-        positions = [(0, 0, 584, 292), (616, 0, 584, 292)]
-    body = ''
-    for i, (name, (x, y, iw, ih)) in enumerate(zip(('notch', 'carrick'), positions)):
-        body += f'<defs><clipPath id="image-{i}"><rect x="{x}" y="{y}" width="{iw}" height="{ih}" rx="8"/></clipPath></defs>'
-        body += (f'<image x="{x}" y="{y}" width="{iw}" height="{ih}" '
-                 f'preserveAspectRatio="xMidYMid meet" clip-path="url(#image-{i})" '
-                 f'href="data:image/png;base64,{images[name]}"/>')
-    suffix = '-mobile' if mobile else ''
-    save(f'selected-work{suffix}.svg', w, h, body,
-         'Notch Player and CARRICK — product previews',
-         'Notch Player shows its music island and lock-screen record using demo tracks. '
-         'CARRICK shows a sample field report and the planner review interface, using synthetic data.')
-
-print('Built four mastheads and two responsive product spreads.')
+print('Built four responsive mastheads.')

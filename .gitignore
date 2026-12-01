@@ -28,10 +28,7 @@
 /docs/*
 !/docs/profile-design.md
 
-# Current profile identity and product previews.
+# Current profile identity.
 !/assets/profile/
 /assets/profile/*
 !/assets/profile/masthead-*.svg
-!/assets/profile/selected-work*.svg
-!/assets/profile/notch-preview.png
-!/assets/profile/carrick-preview.png

@@ -13,11 +13,6 @@ I'm a Computer Engineering student at NMIMS, Mumbai. My work spans AI backends, 
 
 ## Selected work
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/profile/selected-work-mobile.svg">
-  <img src="assets/profile/selected-work.svg" width="100%" alt="Product previews: Notch Player’s music island and lock-screen record, and CARRICK’s field-report review interface. Both use demo data.">
-</picture>
-
 ### [Notch Player ↗](https://github.com/andy1924/notch-player)
 
 Spotify and Apple Music in the MacBook notch, with a lock-screen record, desktop players, and a listening-time widget. **macOS.** [Build & try it](https://github.com/andy1924/notch-player#quick-start).
