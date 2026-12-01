@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="185" viewBox="0 0 640 185" role="img" aria-labelledby="title desc"><title id="title">Let&#x27;s build.</title><desc id="desc">Email Arnav Deshpande about AI, backend, and full-stack engineering opportunities.</desc><style>
+.trace {stroke-dasharray:36 360;animation:trace 12s linear infinite}
+.breathe {animation:breathe 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.disc {animation:spin 28s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes trace {to {stroke-dashoffset:-792}}
+@keyframes breathe {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes spin {to {transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.trace,.breathe,.disc{animation:none}}
+</style><path d="M0 1 H640" stroke="#D1D7DD" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="0" y="38" fill="#535C66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" letter-spacing="1" text-anchor="start">CONTACT / COLLABORATE</text><text x="0" y="143" fill="#17191C" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700" letter-spacing="-3" text-anchor="start">Let's build<tspan fill="#B73F28">.</tspan></text><path d="M580 93 H624 V137 M580 137 L624 93" stroke="#B73F28" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>

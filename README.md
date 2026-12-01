@@ -13,19 +13,39 @@ I'm a Computer Engineering student at NMIMS, Mumbai. My work spans AI backends, 
 
 ## Selected work
 
-### [Notch Player ↗](https://github.com/andy1924/notch-player)
+<h3><a href="https://github.com/andy1924/notch-player"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/notch-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/notch-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/notch-light.svg">
+  <img src="assets/profile/notch-dark.svg" width="100%" alt="Notch Player — open the repository">
+</picture></a></h3>
 
 Spotify and Apple Music in the MacBook notch, with a lock-screen record, desktop players, and a listening-time widget. **macOS.** [Build & try it](https://github.com/andy1924/notch-player#quick-start).
 
-### [CARRICK ↗](https://github.com/andy1924/CARRICK)
+<h3><a href="https://github.com/andy1924/CARRICK"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/carrick-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/carrick-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/carrick-light.svg">
+  <img src="assets/profile/carrick-dark.svg" width="100%" alt="CARRICK — open the repository">
+</picture></a></h3>
 
 Field reports become traceable schedule-update proposals. AI suggests the activity; a planner reviews the dates and changes before export. **Python · SQLite · RAG.** [Architecture](https://github.com/andy1924/CARRICK/blob/main/docs/architecture/ai-rag.md).
 
-### [BRAVIA TV Launcher ↗](https://github.com/andy1924/bravia-tv-launcher)
+<h3><a href="https://github.com/andy1924/bravia-tv-launcher"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/bravia-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/bravia-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/bravia-light.svg">
+  <img src="assets/profile/bravia-dark.svg" width="100%" alt="BRAVIA TV Launcher — open the repository">
+</picture></a></h3>
 
 A five-app dock, deliberate focus motion, and a clock screensaver for Sony BRAVIA and Google TV. **Android TV.** [Preview & setup](https://github.com/andy1924/bravia-tv-launcher#build-from-source).
 
-### [Khetify ↗](https://github.com/andy1924/khetify)
+<h3><a href="https://github.com/andy1924/khetify"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/khetify-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/khetify-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/khetify-light.svg">
+  <img src="assets/profile/khetify-dark.svg" width="100%" alt="Khetify — open the repository">
+</picture></a></h3>
 
 A farming-app MVP with farm planning, satellite imagery, NDVI, and AI-assisted plant-photo assessment. **React Native · Expo · TypeScript.** [Integrations](https://github.com/andy1924/khetify#ict-ai-integrations-and-limits).
 
@@ -65,8 +85,13 @@ Notch Player builds from source; lock-screen behavior varies by macOS version. C
 
 </details>
 
----
+<p><a href="mailto:deshpandearnavn@gmail.com"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/profile/contact-light-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/contact-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/contact-light.svg">
+  <img src="assets/profile/contact-dark.svg" width="100%" alt="Let's build — email Arnav Deshpande">
+</picture></a></p>
 
-Badminton, lifting, F1, music, and getting outdoors when I can.
+**Open to AI, backend, and full-stack opportunities.** [Email](mailto:deshpandearnavn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arnav-deshpande-35251b202/)
 
-**Open to AI, backend, and full-stack opportunities.** [Get in touch ↗](mailto:deshpandearnavn@gmail.com)
+<sub>Away from the keyboard: badminton, lifting, F1, music, and getting outdoors.</sub>

@@ -31,4 +31,4 @@
 # Current profile identity.
 !/assets/profile/
 /assets/profile/*
-!/assets/profile/masthead-*.svg
+!/assets/profile/*.svg
