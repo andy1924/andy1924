@@ -19,3 +19,14 @@
 !/assets/sketchbook/graph-light.png
 !/assets/sketchbook/cricket.png
 !/assets/sketchbook/cricket-light.png
+
+# Editorial profile assets and their reproducible source.
+!/assets/editorial/
+/assets/editorial/*
+!/assets/editorial/*.svg
+!/scripts/
+/scripts/*
+!/scripts/build_profile.py
+!/docs/
+/docs/*
+!/docs/profile-design.md
