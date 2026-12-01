@@ -59,7 +59,7 @@ for theme,P in THEMES.items():
    'notch':('A little room','for music.'),
    'bravia':('A quieter','home screen.'),
    'khetify':('Technology,','closer to the field.'),
-   'kintsugi':('Some things are','worth repairing.')
+   'carrick':('From field notes','to a clearer plan.')
   }
   s=rect(0,0,1200,280,'bg',14)
   s+=text(32,40,num,22,'accent','serif',extra='font-style="italic"')
@@ -113,15 +113,16 @@ for theme,P in THEMES.items():
  d+=text(550,179,'closer to the field',19,'accent','serif',extra='font-style="italic"')
  card('khetify','03','MOBILE / AGRITECH',d,'Khetify','A farm-planning phone interface over contour lines, with a satellite field outline. A conceptual illustration of the MVP.')
 
- # Kintsugi: mending paths form a deliberate visual connection to the notebook.
- d=rect(227,92,348,181,'panel',8,'line')
- for x in range(244,565,16): d+=path(f'M{x} 103 V262','line',.7)
- for y in range(109,269,16): d+=path(f'M238 {y} H565','line',.7)
- d+=path('M335 131 L386 159 L370 189 L416 205 L452 244','bg',17)
- d+=path('M335 131 L386 159 L370 189 L416 205 L452 244','accent',3)
- for x,y in [(345,138),(361,147),(379,157),(378,175),(373,190),(394,198),(413,205),(430,220),(445,236)]: d+=path(f'M{x-9} {y+7} L{x+8} {y-8}','accent',2)
- d+=path('M575 153 C625 106 669 114 656 151 C647 178 618 176 615 151 C612 117 642 94 666 108','muted',1.5)
- d+=path('M674 107 L689 81','ink',2)
- d+=text(85,233,'worth repairing.',20,'accent','serif',extra='font-style="italic"')
- card('kintsugi','04','FULL STACK / COMPUTER VISION',d,'Kintsugi','A textile repair stitched in warm copper thread, with a needle. A conceptual illustration of the visible-mending studio.')
+ # CARRICK: construction context meets a planner-reviewed schedule.
+ d=path('M152 264 V100 M178 264 V100 M148 101 H370 L165 65 L100 101 H148 M165 65 V264 M152 264 L178 238 L152 212 L178 186 L152 160 L178 134 L152 108','muted',2)
+ d+=path('M115 264 H213 M323 101 V165 M315 165 Q323 179 331 165','ink',2)
+ d+=rect(333,111,298,155,'panel',9,'line')
+ d+=path('M350 147 H613 M414 130 V249 M464 157 V249 M514 157 V249 M564 157 V249','line',1)
+ for y in (166,193,220,247): d+=path(f'M350 {y} H613','line',1)
+ d+=text(350,137,'PLAN / REVIEW',14,'muted','mono')
+ for x,y,w in [(428,158,49),(455,185,66),(507,212,63)]: d+=rect(x,y,w,14,'wash',4,'muted')
+ d+=circle(606,110,23,'wash','muted',1)+path('M596 110 L603 117 L617 102','accent',3)
+ d+=text(353,289,'a planner stays in the loop',18,'accent','serif',extra='font-style="italic"')
+ card('carrick','04','APPLIED AI / INFRASTRUCTURE',d,'CARRICK','A construction crane beside a planner-reviewed project schedule. A conceptual illustration of field reports becoming traceable schedule updates.')
+
 print('Generated',len(list(OUT.glob('*.svg'))),'theme-aware editorial assets.')

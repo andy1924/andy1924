@@ -30,11 +30,11 @@ Recent projects, from desktop experiments to applied AI.
 <p>A farming-app MVP connecting farm planning with dated satellite imagery, NDVI, weather inputs, and AI-assisted plant-photo assessment.</p>
 <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
 <p><a href="https://github.com/andy1924/khetify#run-on-android">Run on Android</a> · <a href="https://github.com/andy1924/khetify#ict-ai-integrations-and-limits">Integrations & limits</a></p>
-<h3><a href="https://github.com/andy1924/kintsugi">Kintsugi ↗</a></h3>
-<p><a href="https://github.com/andy1924/kintsugi"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial/kintsugi-light.svg"><img src="assets/editorial/kintsugi-dark.svg" width="100%" alt="Kintsugi: an illustrated textile repair with copper stitching and a needle."></picture></a></p>
-<p>A visible-mending studio: photo-based damage assessment, segmentation, printable repair guides, and workflows for finding a maker.</p>
-<p><code>React</code> <code>FastAPI</code> <code>Computer vision</code></p>
-<p><a href="https://github.com/andy1924/kintsugi#run-locally">Run the studio</a> · <a href="https://github.com/andy1924/kintsugi#models">How it works</a></p>
+<h3><a href="https://github.com/andy1924/CARRICK">CARRICK ↗</a></h3>
+<p><a href="https://github.com/andy1924/CARRICK"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial/carrick-light.svg"><img src="assets/editorial/carrick-dark.svg" width="100%" alt="CARRICK: an illustrated construction crane beside a reviewed project schedule."></picture></a></p>
+<p>Field reports become traceable schedule-update proposals. AI suggests activity matches; planners review dates and changes before XER/CSV export.</p>
+<p><code>Python</code> <code>SQLite</code> <code>RAG</code></p>
+<p><a href="https://github.com/andy1924/CARRICK#run-locally">Run the workspace</a> · <a href="https://github.com/andy1924/CARRICK/blob/main/docs/architecture/ai-rag.md">AI architecture</a></p>
 
 ## Open source
 
@@ -46,9 +46,6 @@ Recently, I've been working on telemetry, structured-output evaluation, and docu
 - **[Sprig](https://github.com/Masterminds/sprig/pull/499)** — clearer Go template date-duration documentation.
 
 ## Research & earlier work
-
-**[CARRICK](https://github.com/andy1924/CARRICK)** · Python, SQLite, RAG<br>
-Field reports become traceable schedule-update proposals, with planner review before export. Supports XER/CSV schedules and optional AI-assisted activity matching.
 
 **[Graph-RAG](https://github.com/andy1924/Graph-RAG)** · Python, Neo4j, ChromaDB<br>
 Research I co-authored comparing multimodal, graph-based retrieval with a chunk-based baseline. We evaluated answer quality, hallucinations, and response time.
@@ -83,7 +80,7 @@ Updated XER output passes a parser round trip. Independent import into Oracle P6
 
 ### Recent project maturity
 
-Notch Player currently builds from source; lock-screen behavior varies by macOS version. BRAVIA's redesigned focus motion still needs TV testing. Khetify is a demo with a mix of live integrations and local fixtures. Kintsugi's photo assessment requires review; physical scale needs a user measurement.
+Notch Player currently builds from source; lock-screen behavior varies by macOS version. BRAVIA's redesigned focus motion still needs TV testing. Khetify is a demo with a mix of live integrations and local fixtures.
 
 </details>
 

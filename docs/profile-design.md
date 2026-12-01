@@ -21,6 +21,6 @@ Projects use a single-column reading order with wide, compact illustration plate
 
 ## Content sourcing
 
-Project descriptions were checked against the public default-branch READMEs of Notch Player, BRAVIA TV Launcher, Khetify, Kintsugi, CARRICK, and Graph-RAG. Upstream PRs were found using `author:andy1924 -user:andy1924`, sorted by recent updates. Contributions are described as pull requests without assuming merged status. Existing team attribution and research limitations are retained.
+Project descriptions were checked against the public default-branch READMEs of Notch Player, BRAVIA TV Launcher, Khetify, CARRICK, and Graph-RAG. Upstream PRs were found using `author:andy1924 -user:andy1924`, sorted by recent updates. Contributions are described as pull requests without assuming merged status. Existing team attribution and research limitations are retained.
 
 Only the profile README, design notes, artwork generator, and explicitly allowed profile assets are intended for this repository. Local resume files, generated review previews, private data, and other workspace material stay ignored.
