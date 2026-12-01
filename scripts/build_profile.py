@@ -41,40 +41,47 @@ def save(name,w,h,body,title,description):
  (OUT/name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">{escape(title)}</title><desc id="desc">{escape(description)}</desc>{STYLE}{body}</svg>\n')
 
 
-def monogram():
- # A solid, extruded letter assembled from a stack of machined profiles.
- # Affine projection keeps the artwork sharp and editable at every size.
- shape='M0 220 L82 0 H145 L228 220 H166 L152 177 H76 L62 220 Z M92 130 H136 L114 59 Z'
- outer=[(0,220),(82,0),(145,0),(228,220),(166,220),(152,177),(76,177),(62,220)]
- inner=[(92,130),(136,130),(114,59)]
- dx,dy=85,-74
- s=''
- s+='<g class="breathe">'
- s+=f'<g transform="translate({dx} {dy})">'+path(shape,'accent',1,'back','fill-rule="evenodd"')+'</g>'
- for polygon in (outer,inner):
-  for a,b in zip(polygon,polygon[1:]+polygon[:1]):
-   pts=f'M{a[0]} {a[1]} L{b[0]} {b[1]} L{b[0]+dx} {b[1]+dy} L{a[0]+dx} {a[1]+dy} Z'
-   s+=path(pts,'side',.5,'side')
- # Repeated contour planes make the volume tangible without gradients/glow.
- for j in range(30,0,-1):
-  t=j/30
-  s+=f'<g transform="translate({dx*t:.3f} {dy*t:.3f})">'+path(shape,'accent',.65,'none','fill-rule="evenodd" opacity=".7"')+'</g>'
- s+=path(shape,'face',1,'face','fill-rule="evenodd"')
- s+=path('M82 0 L114 59 M145 0 L114 59','ink',.5,'none','opacity=".18"')
- s+='</g>'
+# Arial-BoldMT's actual outlined A at 1000 em, exported with CoreText.
+# The same glyph metrics set the front face, baseline, and A-to-r advance.
+A_PATH='M718.2617 715.8203 L561.0352 715.8203 L498.5352 553.2227 L212.4023 553.2227 L153.3203 715.8203 L0 715.8203 L278.8086 0 L431.6406 0 Z M452.1484 432.6172 L353.5156 166.9922 L256.8359 432.6172 Z'
+A_CONTOURS=[
+ [(718.2617,715.8203),(561.0352,715.8203),(498.5352,553.2227),(212.4023,553.2227),(153.3203,715.8203),(0,715.8203),(278.8086,0),(431.6406,0)],
+ [(452.1484,432.6172),(353.5156,166.9922),(256.8359,432.6172)],
+]
+A_CAP=715.8203125
+A_ADVANCE=722.16796875
+A_DEPTH=(-90,-50)
 
+
+def monogram():
+ # A shallow, solid extrusion; the front remains part of the fixed wordmark.
+ # Only the material highlights move, so the letter never leaves its baseline.
+ dx,dy=A_DEPTH
+ dark=C['ink']=='#F0EEE8'
+ stops=('#3C2925','#A56046','#623B30') if dark else ('#9B482E','#D18B68','#A55A3C')
+ s=f'<defs><linearGradient id="a-depth" x1="-90" y1="-50" x2="540" y2="716" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="{stops[0]}"/><stop offset=".52" stop-color="{stops[1]}"/><stop offset="1" stop-color="{stops[2]}"/></linearGradient></defs>'
+ s+='<style>.a-glint{stroke-dasharray:90 2700;animation:a-glint 8s linear infinite}.a-rib{animation:a-rib 8s ease-in-out infinite}@keyframes a-glint{to{stroke-dashoffset:-2790}}@keyframes a-rib{0%,100%{opacity:.12}50%{opacity:.4}}@media(prefers-reduced-motion:reduce){.a-glint,.a-rib{animation:none}}</style>'
+ s+=f'<g transform="translate({dx} {dy})">'+path(A_PATH,'side',1,'side','fill-rule="evenodd"')+'</g>'
+ for contour in A_CONTOURS:
+  for a,b in zip(contour,contour[1:]+contour[:1]):
+   d=f'M{a[0]} {a[1]} L{b[0]} {b[1]} L{b[0]+dx} {b[1]+dy} L{a[0]+dx} {a[1]+dy} Z'
+   s+=path(d,'none',0,'url(#a-depth)')
+ # Six fine copper ribs replace the dense thirty-plane wire mesh.
+ for j in range(6,0,-1):
+  t=j/7
+  s+=f'<g transform="translate({dx*t:.3f} {dy*t:.3f})">'+path(A_PATH,'accent',1.8,'none',f'fill-rule="evenodd" class="a-rib" opacity=".22" style="animation-delay:-{j*.7:.1f}s"')+'</g>'
+ s+=path(A_PATH,'ink',.8,'ink','fill-rule="evenodd"')
+ s+=path(A_PATH,'accent',3.3,'none','fill-rule="evenodd" class="a-glint" opacity=".75"')
  return s
 
 
 def first_name(baseline,size,spacing):
- # Match Arial's cap height and baseline. Mirroring puts the extrusion to the
- # left, so the sculpted A reads directly into the remaining letters.
- cap_height=size*.7295
- scale=cap_height/220
- origin=4+(85+228)*scale
- top=baseline-cap_height
- s=f'<g transform="translate({origin:.3f} {top:.3f}) scale({-scale:.6f} {scale:.6f})">{monogram()}</g>'
- s+=text(origin+size*.025,baseline,'rnav',size,'ink',700,spacing)
+ scale=size/1000
+ face_x=4-A_DEPTH[0]*scale
+ top=baseline-A_CAP*scale
+ s=f'<g transform="translate({face_x:.4f} {top:.4f}) scale({scale:.6f})">{monogram()}</g>'
+ # Use the font's real glyph advance, including the existing tracking.
+ s+=text(face_x+A_ADVANCE*scale+spacing,baseline,'rnav',size,'ink',700,spacing)
  return s
 
 
